@@ -1,0 +1,1 @@
+Developed a machine learning–based diabetes prediction system with extensive feature engineering, implemented and evaluated Logistic Regression, Decision Tree, and Random Forest models, and analyzed performance using accuracy, precision, recall, and confusion matrices.
